@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Large generated outputs and packaging artifacts
+**/evidence/
+**/screenshots/
+**/i220832-AyaanKhan-Screenshots-A01/
+**/*.pcap
+**/*.zip
+**/*.pdf
+**/*.docx
+**/*.png
+
+# Common model / ML artifacts
+models/
+weights/
+checkpoints/
+datasets/
+data/
+*.pt
+*.pth
+*.onnx
+*.h5
+*.ckpt
+*.safetensors
+*.joblib
+*.pkl
+*.npy
+*.npz
+
+/**/*.pcap
+*.pcap

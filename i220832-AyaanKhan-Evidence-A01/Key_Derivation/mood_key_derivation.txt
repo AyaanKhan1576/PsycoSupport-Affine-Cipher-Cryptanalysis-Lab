@@ -1,0 +1,220 @@
+=== Mood: row_1 ===
+Samples=1, Aggregate N=486
+Top ciphertext letters: O, C, P
+
+-- Candidate testing (Al-Kindi) --
+[1] O->E, P->T  ->  a=7, b=12, chi2=1670.953
+  Use pairs: O->E, P->T
+    (C1-C2)=25, (P1-P2)=11, inv(P1-P2)=19
+    a = ((14-15)*inv(11)) mod 26 = 7
+    b = 14 - 7*4 mod 26 = 12
+[2] P->T, O->E  ->  a=7, b=12, chi2=1670.953
+  Use pairs: P->T, O->E
+    (C1-C2)=1, (P1-P2)=15, inv(P1-P2)=7
+    a = ((15-14)*inv(15)) mod 26 = 7
+    b = 15 - 7*19 mod 26 = 12
+[3] O->T, P->E  ->  a=19, b=17, chi2=2572.974
+  Use pairs: O->T, P->E
+    (C1-C2)=25, (P1-P2)=15, inv(P1-P2)=7
+    a = ((14-15)*inv(15)) mod 26 = 19
+    b = 14 - 19*19 mod 26 = 17
+[4] P->E, O->T  ->  a=19, b=17, chi2=2572.974
+  Use pairs: P->E, O->T
+    (C1-C2)=1, (P1-P2)=11, inv(P1-P2)=19
+    a = ((15-14)*inv(11)) mod 26 = 19
+    b = 15 - 19*4 mod 26 = 17
+[5] O->T, P->O  ->  a=5, b=23, chi2=3169.621
+  Use pairs: O->T, P->O
+    (C1-C2)=25, (P1-P2)=5, inv(P1-P2)=21
+    a = ((14-15)*inv(5)) mod 26 = 5
+    b = 14 - 5*19 mod 26 = 23
+[6] P->O, O->T  ->  a=5, b=23, chi2=3169.621
+  Use pairs: P->O, O->T
+    (C1-C2)=1, (P1-P2)=21, inv(P1-P2)=5
+    a = ((15-14)*inv(21)) mod 26 = 5
+    b = 15 - 5*14 mod 26 = 23
+[7] O->O, P->T  ->  a=21, b=6, chi2=3377.718
+  Use pairs: O->O, P->T
+    (C1-C2)=25, (P1-P2)=21, inv(P1-P2)=5
+    a = ((14-15)*inv(21)) mod 26 = 21
+    b = 14 - 21*14 mod 26 = 6
+[8] P->T, O->O  ->  a=21, b=6, chi2=3377.718
+  Use pairs: P->T, O->O
+    (C1-C2)=1, (P1-P2)=5, inv(P1-P2)=21
+    a = ((15-14)*inv(5)) mod 26 = 21
+    b = 15 - 21*19 mod 26 = 6
+
+-- Brute-force best --
+a=3, b=2, chi2=38.349
+
+== Selected key ==
+a=3, b=2 (from Brute-force); justification: minimal chi-square after decryption.
+
+=== Mood: row_2 ===
+Samples=1, Aggregate N=845
+Top ciphertext letters: A, D, U
+
+-- Candidate testing (Al-Kindi) --
+[1] A->E, D->T  ->  a=21, b=20, chi2=29.211
+  Use pairs: A->E, D->T
+    (C1-C2)=23, (P1-P2)=11, inv(P1-P2)=19
+    a = ((0-3)*inv(11)) mod 26 = 21
+    b = 0 - 21*4 mod 26 = 20
+[2] D->T, A->E  ->  a=21, b=20, chi2=29.211
+  Use pairs: D->T, A->E
+    (C1-C2)=3, (P1-P2)=15, inv(P1-P2)=7
+    a = ((3-0)*inv(15)) mod 26 = 21
+    b = 3 - 21*19 mod 26 = 20
+[3] D->T, U->A  ->  a=21, b=20, chi2=29.211
+  Use pairs: D->T, U->A
+    (C1-C2)=9, (P1-P2)=19, inv(P1-P2)=11
+    a = ((3-20)*inv(19)) mod 26 = 21
+    b = 3 - 21*19 mod 26 = 20
+[4] U->A, D->T  ->  a=21, b=20, chi2=29.211
+  Use pairs: U->A, D->T
+    (C1-C2)=17, (P1-P2)=7, inv(P1-P2)=15
+    a = ((20-3)*inv(7)) mod 26 = 21
+    b = 20 - 21*0 mod 26 = 20
+[5] A->T, D->A  ->  a=19, b=3, chi2=2164.351
+  Use pairs: A->T, D->A
+    (C1-C2)=23, (P1-P2)=19, inv(P1-P2)=11
+    a = ((0-3)*inv(19)) mod 26 = 19
+    b = 0 - 19*19 mod 26 = 3
+[6] D->A, A->T  ->  a=19, b=3, chi2=2164.351
+  Use pairs: D->A, A->T
+    (C1-C2)=3, (P1-P2)=7, inv(P1-P2)=15
+    a = ((3-0)*inv(7)) mod 26 = 19
+    b = 3 - 19*0 mod 26 = 3
+[7] D->O, U->T  ->  a=19, b=23, chi2=2221.846
+  Use pairs: D->O, U->T
+    (C1-C2)=9, (P1-P2)=21, inv(P1-P2)=5
+    a = ((3-20)*inv(21)) mod 26 = 19
+    b = 3 - 19*14 mod 26 = 23
+[8] U->T, D->O  ->  a=19, b=23, chi2=2221.846
+  Use pairs: U->T, D->O
+    (C1-C2)=17, (P1-P2)=5, inv(P1-P2)=21
+    a = ((20-3)*inv(5)) mod 26 = 19
+    b = 20 - 19*19 mod 26 = 23
+
+-- Brute-force best --
+a=21, b=20, chi2=29.211
+
+== Selected key ==
+a=21, b=20 (from Al-Kindi); justification: minimal chi-square after decryption.
+
+=== Mood: row_3 ===
+Samples=1, Aggregate N=672
+Top ciphertext letters: W, Y, Q
+
+-- Candidate testing (Al-Kindi) --
+(no valid Al-Kindi candidates)
+
+-- Brute-force best --
+a=15, b=14, chi2=46.707
+
+== Selected key ==
+a=15, b=14 (from Brute-force); justification: minimal chi-square after decryption.
+
+=== Mood: row_4 ===
+Samples=1, Aggregate N=755
+Top ciphertext letters: C, I, X
+
+-- Candidate testing (Al-Kindi) --
+[1] C->E, X->T  ->  a=17, b=12, chi2=2394.923
+  Use pairs: C->E, X->T
+    (C1-C2)=5, (P1-P2)=11, inv(P1-P2)=19
+    a = ((2-23)*inv(11)) mod 26 = 17
+    b = 2 - 17*4 mod 26 = 12
+[2] X->T, C->E  ->  a=17, b=12, chi2=2394.923
+  Use pairs: X->T, C->E
+    (C1-C2)=21, (P1-P2)=15, inv(P1-P2)=7
+    a = ((23-2)*inv(15)) mod 26 = 17
+    b = 23 - 17*19 mod 26 = 12
+[3] C->T, X->E  ->  a=9, b=13, chi2=2630.299
+  Use pairs: C->T, X->E
+    (C1-C2)=5, (P1-P2)=15, inv(P1-P2)=7
+    a = ((2-23)*inv(15)) mod 26 = 9
+    b = 2 - 9*19 mod 26 = 13
+[4] X->E, C->T  ->  a=9, b=13, chi2=2630.299
+  Use pairs: X->E, C->T
+    (C1-C2)=21, (P1-P2)=11, inv(P1-P2)=19
+    a = ((23-2)*inv(11)) mod 26 = 9
+    b = 23 - 9*4 mod 26 = 13
+[5] I->T, X->O  ->  a=23, b=13, chi2=2712.303
+  Use pairs: I->T, X->O
+    (C1-C2)=11, (P1-P2)=5, inv(P1-P2)=21
+    a = ((8-23)*inv(5)) mod 26 = 23
+    b = 8 - 23*19 mod 26 = 13
+[6] X->O, I->T  ->  a=23, b=13, chi2=2712.303
+  Use pairs: X->O, I->T
+    (C1-C2)=15, (P1-P2)=21, inv(P1-P2)=5
+    a = ((23-8)*inv(21)) mod 26 = 23
+    b = 23 - 23*14 mod 26 = 13
+[7] C->O, X->T  ->  a=25, b=16, chi2=4085.896
+  Use pairs: C->O, X->T
+    (C1-C2)=5, (P1-P2)=21, inv(P1-P2)=5
+    a = ((2-23)*inv(21)) mod 26 = 25
+    b = 2 - 25*14 mod 26 = 16
+[8] X->T, C->O  ->  a=25, b=16, chi2=4085.896
+  Use pairs: X->T, C->O
+    (C1-C2)=21, (P1-P2)=5, inv(P1-P2)=21
+    a = ((23-2)*inv(5)) mod 26 = 25
+    b = 23 - 25*19 mod 26 = 16
+
+-- Brute-force best --
+a=11, b=10, chi2=49.584
+
+== Selected key ==
+a=11, b=10 (from Brute-force); justification: minimal chi-square after decryption.
+
+=== Mood: row_5 ===
+Samples=1, Aggregate N=671
+Top ciphertext letters: I, G, J
+
+-- Candidate testing (Al-Kindi) --
+[1] I->E, J->T  ->  a=7, b=6, chi2=60.577
+  Use pairs: I->E, J->T
+    (C1-C2)=25, (P1-P2)=11, inv(P1-P2)=19
+    a = ((8-9)*inv(11)) mod 26 = 7
+    b = 8 - 7*4 mod 26 = 6
+[2] G->A, J->T  ->  a=7, b=6, chi2=60.577
+  Use pairs: G->A, J->T
+    (C1-C2)=23, (P1-P2)=7, inv(P1-P2)=15
+    a = ((6-9)*inv(7)) mod 26 = 7
+    b = 6 - 7*0 mod 26 = 6
+[3] J->T, I->E  ->  a=7, b=6, chi2=60.577
+  Use pairs: J->T, I->E
+    (C1-C2)=1, (P1-P2)=15, inv(P1-P2)=7
+    a = ((9-8)*inv(15)) mod 26 = 7
+    b = 9 - 7*19 mod 26 = 6
+[4] J->T, G->A  ->  a=7, b=6, chi2=60.577
+  Use pairs: J->T, G->A
+    (C1-C2)=3, (P1-P2)=19, inv(P1-P2)=11
+    a = ((9-6)*inv(19)) mod 26 = 7
+    b = 9 - 7*19 mod 26 = 6
+[5] G->T, J->O  ->  a=15, b=7, chi2=1379.857
+  Use pairs: G->T, J->O
+    (C1-C2)=23, (P1-P2)=5, inv(P1-P2)=21
+    a = ((6-9)*inv(5)) mod 26 = 15
+    b = 6 - 15*19 mod 26 = 7
+[6] J->O, G->T  ->  a=15, b=7, chi2=1379.857
+  Use pairs: J->O, G->T
+    (C1-C2)=3, (P1-P2)=21, inv(P1-P2)=5
+    a = ((9-6)*inv(21)) mod 26 = 15
+    b = 9 - 15*14 mod 26 = 7
+[7] I->T, J->A  ->  a=15, b=9, chi2=1532.161
+  Use pairs: I->T, J->A
+    (C1-C2)=25, (P1-P2)=19, inv(P1-P2)=11
+    a = ((8-9)*inv(19)) mod 26 = 15
+    b = 8 - 15*19 mod 26 = 9
+[8] J->A, I->T  ->  a=15, b=9, chi2=1532.161
+  Use pairs: J->A, I->T
+    (C1-C2)=1, (P1-P2)=7, inv(P1-P2)=15
+    a = ((9-8)*inv(7)) mod 26 = 15
+    b = 9 - 15*0 mod 26 = 9
+
+-- Brute-force best --
+a=7, b=6, chi2=60.577
+
+== Selected key ==
+a=7, b=6 (from Al-Kindi); justification: minimal chi-square after decryption.
